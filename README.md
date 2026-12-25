@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/dashboard.svg" alt="Aastha Bisht: MBA student in Business Analytics and Marketing, aspiring data analyst" width="100%">
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/aastha-bisht-386064340)
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=3fb950)](https://github.com/aasthabisht41-hue)
