@@ -41,7 +41,7 @@ I turn data into business insight using Python, statistical analysis, predictive
 ## 🎓 Education
 | Qualification | Institution | Result |
 |---|---|---|
-| MBA, Business Analytics and Marketing (2025 to present) | Galgotias University | 9.04 SGPA (Sem 1) |
+| MBA, Business Analytics and Marketing (2025 to present) | Galgotias University | 9.04 SGPA  |
 | B.Sc. (Hons.) Agriculture (2021 to 2025) | Graphic Era Hill University | 8.32 CGPA |
 | Intermediate and Matriculation (CBSE) | Nosegay Public School | 73% and 77.5% |
 
