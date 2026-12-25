@@ -1,54 +1,137 @@
-<h1 align="center">Hi 👋, I'm Aastha Bisht</h1>
-<h3 align="center">Aspiring Business Analyst / Data Analyst | MBA in Business Analytics & Marketing</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/aastha-bisht-386064340"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:aasthabisht.41@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/u/aastha_bisht"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-</p>
+
+# Hi there, I'm Aastha Bisht! 👋
+
+### MBA Student | Business Analytics & Marketing | Aspiring Data Analyst
+
+🎓 MBA student at **Galgotias University**, specializing in Business Analytics & Marketing, with a B.Sc. (Hons.) in Agriculture from Graphic Era Hill University.
+
+📊 Passionate about transforming data into actionable business insights through Python, statistical analysis, predictive modelling, and data visualization.
+
+🌱 Interested in Business Intelligence, Market Research, Consumer Behaviour, Demand Forecasting, and Data-Driven Decision Making.
+
 ---
-🚀 About Me
-I turn data into practical business decisions. I am pursuing an MBA in Business Analytics & Marketing, backed by a B.Sc. (Hons.) in Agriculture, which gives me an edge in agri-business and supply chain problems.
-📊 Working with Python, SQL, Excel, Tableau and Power BI
-🔍 Interested in forecasting, consumer behaviour and market research
-🎯 Open to Business Analyst and Data Analyst internships and roles
-📍 Based in India (Khatima, Uttarakhand)
+
+## 💻 Technical Skills
+
+**Programming & Data Analytics**
+- Python (Pandas, NumPy, Scikit-learn)
+- Statistical Analysis
+- Data Cleaning & Feature Engineering
+- Predictive Analytics & Forecasting
+
+**Data Visualization**
+- Power BI
+- Tableau
+- Matplotlib
+- Excel Charts & Dashboards
+
+**Database & Spreadsheets**
+- SQL
+- Advanced Microsoft Excel
+- Pivot Tables & VLOOKUP
+
+**Business & Marketing Analytics**
+- Market Research
+- Consumer Behaviour Analysis
+- STP Framework
+- AIDA Model
+- Business Reporting
+
+**Domain Knowledge**
+- Agri-Business Management
+- Supply Chain Management
+- Agricultural Economics
+- Sustainable Agriculture
+
 ---
-🛠️ Skills
-Programming & Analytics
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL_(Basic)-4479A1?style=flat-square&logo=mysql&logoColor=white)
-Visualisation & Reporting
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
-![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-Business & Domain
-`Market Research` `Consumer Behaviour` `STP` `AIDA` `Statistical Analysis` `Forecasting` `Supply Chain` `Agri-Business`
+
+## 🚀 Featured Projects
+
+### 📊 Agricultural Sales Demand Forecasting
+**Tools:** Python, Pandas, Scikit-learn, Matplotlib
+
+- Developed a time-series demand forecasting model using agricultural commodity sales data.
+- Applied data cleaning, feature engineering, and regression modelling.
+- Achieved approximately **18% reduction in MAE** compared to the baseline model.
+- Translated forecasting results into actionable procurement and supply-chain recommendations.
+
+### 📈 Consumer Behaviour & Buying Pattern Study
+**Tools:** Market Research, Statistical Analysis, STP, AIDA
+
+- Conducted primary market research using survey-based data collection.
+- Analysed consumer preferences and purchasing patterns across demographic segments.
+- Applied STP and AIDA frameworks to identify behavioural drivers.
+- Developed targeted marketing recommendations for brand positioning.
+
+### 🌱 Sustainable Agriculture & Smart Farming Research
+**Domain:** Agriculture, Sustainability, Agri-Business
+
+- Conducted field-based research on sustainable farming techniques and soil science.
+- Explored agricultural economics and agri-business management.
+- Participated in the Indo-Dutch Horticulture Technologies Exposure Programme.
+- Gained exposure to precision agriculture and modern crop management practices.
+
 ---
-📂 Featured Project
-🌾 Agricultural Sales Demand Forecasting
-	
-Problem	Predict monthly demand cycles for agri-commodities
-Tools	Python, Pandas, Scikit-learn, Matplotlib
-Approach	Data cleaning, feature engineering, regression modelling
-Result	~18% reduction in MAE over baseline
-Business value	Supply chain recommendations to support smarter procurement
+
+## 🎓 Education
+
+**Galgotias University**
+- Master of Business Administration (MBA)
+- Specialization: Business Analytics & Marketing
+- 2025 – Present
+- Semester 1 SGPA: 9.04
+
+**Graphic Era Hill University**
+- B.Sc. (Hons.) Agriculture
+- 2021 – 2025
+- CGPA: 8.32/10
+
+**Nosegay Public School**
+- Intermediate (CBSE): 73%
+- Matriculation (CBSE): 77.5%
+
 ---
-🔎 Other Work
-Consumer Behaviour & Buying Pattern Study: Survey-based primary research using STP and AIDA to identify purchase drivers and recommend brand positioning.
-Sustainable Agriculture & Smart Farming Research: Field-based research with quantitative data collection and analysis.
+
+## 📜 Certifications & Training
+
+- AWS Cloud Practitioner Essentials – Amazon Web Services
+- Supply Chain Management – Reliance Skilling Academy
+- Mushroom Cultivation Training – Agriculture Extension Programme
+- Sericulture Training – State Agriculture Department
+- Indo-Dutch Horticulture Technologies Exposure Programme
+
 ---
-🎓 Education
-Degree	Institution	Years	Score
-MBA, Business Analytics & Marketing	Galgotias University	2025 – Present	SGPA 9.04 (Sem 1)
-B.Sc. (Hons.) Agriculture	Graphic Era Hill University, Bhimtal	2021 – 2025	CGPA 8.32/10
+
+## 🌱 Currently Exploring
+
+- Advanced Python for Data Analytics
+- SQL for Business Intelligence
+- Power BI & Tableau Dashboards
+- Predictive Analytics & Machine Learning
+- Business Intelligence & Strategic Decision-Making
+
 ---
-📜 Certifications
-AWS Cloud Practitioner Essentials, Amazon Web Services
-Supply Chain Management, Reliance Skilling Academy
-Indo-Dutch Horticulture Technologies Exposure, International Agriculture Programme
+
+## 🤝 Leadership & Activities
+
+- Organized academic seminars and coordinated university field visits.
+- Participated in national-level agriculture conferences and presented research findings.
+- Supported peer collaboration across academic projects.
+- Developed communication, teamwork, and presentation skills through academic activities.
+
 ---
-<p align="center"><b>📫 Let's connect! I'm happy to talk about analytics opportunities and collaborations.</b></p>
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Aastha Bisht](https://linkedin.com/in/aastha-bisht-386064340)
+- 💻 GitHub: [aasthabisht41-hue](https://github.com/aasthabisht41-hue)
+- 🧩 LeetCode: [aastha_bisht](https://leetcode.com/u/aastha_bisht)
+
+---
+
+### 💡 My Goal
+
+To leverage analytical thinking, business knowledge, and technical skills to transform complex datasets into meaningful insights and contribute to data-driven business decisions.
+
+**"Turning Data into Insights, and Insights into Impact."** 🚀
+
